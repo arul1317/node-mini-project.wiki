@@ -39,4 +39,4 @@ File Processing Server:
 
 **HINT:** in case of 100k length json array, it will increase the memory footprint in local system(causing temporary hang), so use “Streams” to batch read and send http requests. with this method RESTful server benefits with reduced system load as well. 
 
-**HINT:** use **insertMany** but if json array is of size 100K, use **stream read** and batched **insertMany**. 1. 1. > * 
+**HINT:** use **insertMany** but if json array is of size 100K, use **stream read** and batched **insertMany**.
